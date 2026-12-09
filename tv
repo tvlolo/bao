@@ -1,6 +1,6 @@
 {
-    "spider": "./JAR/spider.jar",
-    "wallpaper": "http://bobohome.ignorelist.com:20247/bing",
+    "spider": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/spider.txt",
+    "wallpaper": "",
     "logo": "./logo",
     "sites": [
         {
@@ -28,7 +28,7 @@
 			"key": "MTV",
 			"name": "🎧┃明星┃MV",
 			"type": 3,
-			"jar": "./JAR/panda.jar",
+			"jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
 			"api": "csp_Bili",
 			"playerType": 2,
 			"ext": {
@@ -45,14 +45,14 @@
       "name": "🐼┃肥猫┃APP",
       "type": 3,
       "api": "csp_AppQi",
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69"
     },
     {
       "key": "干饭",
       "name": "🍚┃干饭┃APP",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_AppDrama2",
        "ext": {
                 "appName": "小苹果",
@@ -70,7 +70,7 @@
       "key": "光盘",
       "name": "📀┃光盘┃APP",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_AppQi",
       "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK"
     },
@@ -80,7 +80,7 @@
       "key": "再来",
       "name": "✌️┃再来┃APP",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_AppDrama2",
  "ext": {
                 "appName": "电影天堂",
@@ -98,7 +98,7 @@
       "key": "一碗",
       "name": "🥣┃一碗┃APP",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_AppDrama2",
       "ext": {
                 "appName": "橘汁",
@@ -116,14 +116,14 @@
       "key": "韩圈",
       "name": "⭕┃韩圈 ┃APP",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_Hxq"
     },
         {
             "key": "一起",
             "name": "👀┃一起┃APP",
             "type": 3,
-            "jar": "./JAR/panda.jar",
+            "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
             "api": "csp_AppYQK",
             "searchable": 1,
             "quickSearch": 1,
@@ -133,7 +133,7 @@
             "key": "番茄",
             "name": "🍅┃番茄┃APP",
             "type": 3,
-            "jar": "./JAR/panda.jar",
+            "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
             "api": "csp_AppFQ",
             "searchable": 1,
             "quickSearch": 1,
@@ -143,7 +143,7 @@
             "key": "咕噜",
             "name": "🕊┃︎咕噜┃APP",
             "type": 3,
-            "jar": "./JAR/panda.jar",
+            "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
             "api": "csp_Gulu",
             "searchable": 1,
             "quickSearch": 1,
@@ -153,7 +153,7 @@
       "key": "蔬菜",
       "name": "🫛┃蔬菜┃APP",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_AppGet",
       "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725"
     },
@@ -161,7 +161,7 @@
       "key": "csp_Jpys",
       "name": "🥇️┃金牌┃影视",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_Jpys",
       "ext":"https://y2s52n7.com"
     },
@@ -169,7 +169,7 @@
       "key": "csp_Wwys",
       "name": "🌾️┃农民┃影视",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200"
     },
@@ -178,7 +178,7 @@
       "key": "csp_SaoHuo",
       "name": "🔥┃火火┃影视",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_SaoHuo",
       "playerType": 2,
       "ext": "https://shdy5.us"
@@ -187,7 +187,7 @@
       "key": "csp_Gz360",
       "name": "🍉┃瓜子┃影视",
       "type": 3,
-      "jar": "./JAR/panda.jar",
+      "jar": "https://cdn.jsdelivr.net/gh/tvlolo/bao@main/JAR/panda.txt",
       "api": "csp_Gz360",
       "playerType": 2
     },
